@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#17162d" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>The Chosen One</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" />
+  </head>
+  <body>
+    <main id="game">
+      <canvas
+        width="640"
+        height="360"
+        aria-label="The Grassy Grove battle arena"
+      ></canvas>
+      <div id="home">
+        <h1>The Chosen One</h1>
+        <div class="wallet">
+          <i data-icon="coin"></i><span id="coins">1,000</span>
+        </div>
+        <div class="menu">
+          <button id="quick" class="big gold">
+            <i data-icon="swords"></i>Quick Fight
+          </button>
+          <button id="multi" class="big">
+            <i data-icon="people"></i>Multiplayer
+          </button>
+        </div>
+        <div class="location"><i data-icon="pin"></i>Grassy Grove</div>
+      </div>
+      <div class="tools">
+        <button id="audio" aria-label="Mute sound" data-icon="sound"></button>
+        <button id="full" aria-label="Fullscreen" data-icon="full"></button>
+      </div>
+      <section id="battle" hidden>
+        <div id="hud">
+          <div id="timer"><span>VS</span><b>00:00</b></div>
+        </div>
+        <div class="controls">
+          <button
+            id="leave"
+            aria-label="Back to title"
+            data-icon="home"
+          ></button>
+          <button
+            id="restart"
+            aria-label="Restart battle"
+            data-icon="restart"
+          ></button>
+          <button
+            id="pause"
+            aria-label="Pause battle"
+            data-icon="pause"
+          ></button>
+          <div id="speeds">
+            <button>0.5×</button><button class="selected">1×</button
+            ><button>2×</button>
+          </div>
+        </div>
+      </section>
+      <div class="shade" hidden><section id="panel"></section></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

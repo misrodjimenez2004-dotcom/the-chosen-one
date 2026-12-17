@@ -1,0 +1,27 @@
+{
+  "name": "the-chosen-one",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --import tsx server/preview.ts",
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "server": "node --import tsx server/index.ts",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.3",
+    "tsx": "^4.20.6",
+    "@fontsource/press-start-2p": "^5.2.5",
+    "@fontsource/chakra-petch": "^5.2.5"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2",
+    "typescript": "^5.9.3",
+    "@types/node": "^24",
+    "@types/ws": "^8",
+    "playwright-core": "^1.56.1",
+    "prettier": "^3"
+  }
+}
